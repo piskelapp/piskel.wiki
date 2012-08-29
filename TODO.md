@@ -3,7 +3,7 @@ List of features to implement
 ### UI
 
 * use slider for preview speed
-* list of last selected colors
+* ~~list of last selected colors~~
 * add toolbar
 * add paint bucket tool
 * add a color grabber (pipette)
