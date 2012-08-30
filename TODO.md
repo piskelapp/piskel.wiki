@@ -2,18 +2,20 @@ List of features to implement
 
 ### UI
 
-* ~~use slider for preview speed~~
-* ~~list of last selected colors~~
 * add toolbar
 * add paint bucket tool
 * add a color grabber (pipette)
 * cancel last action
 * add selection rectangle tool
+* show loading indicator during interaction with service
+* ~~use slider for preview speed~~
+* ~~list of last selected colors~~
 
 ### Misc
 
-* local storage
+* ~~local storage~~
 
 ### Server-side
 
-* switch to a service architecture
+* ~~switch to a service architecture~~
+* restrict access to service to white-listed urls
