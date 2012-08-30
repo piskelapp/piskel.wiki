@@ -15,6 +15,7 @@ List of features to implement
 
 * ~~local storage~~
 * ~~small perf improvement~~
+
 ### Server-side
 
 * restrict access to service to white-listed urls
