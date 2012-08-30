@@ -14,7 +14,7 @@ List of features to implement
 ### Misc
 
 * ~~local storage~~
-
+* ~~small perf improvement~~
 ### Server-side
 
 * ~~switch to a service architecture~~
