@@ -17,5 +17,5 @@ List of features to implement
 * ~~small perf improvement~~
 ### Server-side
 
-* ~~switch to a service architecture~~
 * restrict access to service to white-listed urls
+* ~~switch to a service architecture~~
