@@ -18,5 +18,6 @@ List of features to implement
 
 ### Server-side
 
-* restrict access to service to white-listed urls
+* ~~create /all service~~
+* ~~restrict access to service to white-listed urls~~
 * ~~switch to a service architecture~~
