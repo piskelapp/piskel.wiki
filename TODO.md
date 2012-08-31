@@ -2,6 +2,10 @@ List of features to implement
 
 ### UI
 
+* add slider for canvas dpi
+* add slider for preview dpi
+* create pixel grid
+* allow to edit frame size (the real size, currently 32*32)
 * add toolbar
 * add paint bucket tool
 * add a color grabber (pipette)
