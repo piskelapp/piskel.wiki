@@ -1,0 +1,3 @@
+Welcome to the piskel wiki!
+
+* [[Fiddler Rules]] : to easily work with piskel-website
