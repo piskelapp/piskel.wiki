@@ -1,0 +1,13 @@
+## Documentation
+
+## Contributing
+* [[Development Environment]] : Setup your environment and start codding !
+* [[Fiddler Rules]] : Use [Fiddler](http://www.telerik.com/fiddler) to redirect calls Piskel statics to your local workspace
+
+## Related projects
+
+* [Piskel website](https://github.com/juliandescottes/piskel-website) : Web application based on Google's AppEngine (Python). Contains the website part of piskelapp.com (home, user pages, piskel pages)
+
+## Misc
+
+* [[Old versions]] : Contains a few screenshots of earlier versions of the editor
