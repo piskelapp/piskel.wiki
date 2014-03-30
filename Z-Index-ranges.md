@@ -1,4 +1,3 @@
-
 ## Work in progress
 Currently listing all the z-index found in the application
 
@@ -27,4 +26,4 @@ Currently listing all the z-index found in the application
 ### Misc
 
 * **User message** (eg. 'successfully saved ...') : 10000
-* **Minimap zoom** : 9999
+* **Minimap zoom** : 100
