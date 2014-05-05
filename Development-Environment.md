@@ -1,7 +1,8 @@
 ## Prerequisite
-- To build Piskel, you need to install Node and Grunt.
-- Clone the repository
-- Run npm install
+To build Piskel, you need to :
+- install Node and Grunt.
+- clone the repository
+- run npm install
 
 ## Build
 
