@@ -1,5 +1,5 @@
 ## Contributing
-* [[Development Environment]] : Setup your environment and start codding !
+* [[Development Environment]] : Setup your environment and start coding !
 * [[Fiddler Rules]] : Use [Fiddler](http://www.telerik.com/fiddler) to redirect calls Piskel statics to your local workspace
 
 ## Related projects
