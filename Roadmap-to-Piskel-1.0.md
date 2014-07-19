@@ -1,33 +1,33 @@
-* Release 0.2 : codename Dr Light
-* * Unit tests
-* * Integration tests
+- **Release 0.2 : codename Dr Light**
+  - Unit tests
+  - Integration tests
 
-* Release 0.3 : codename Rush
-* * Palette improvements
-* * Import external palette
-* * Save palette on your account
+- **Release 0.3 : codename Rush**
+  - Palette improvements
+  - Import external palette
+  - Save palette on your account
 
-* Release 0.4 : codename Eddie
-* * Color picker improvements
-* * Replace color picker with one that supports HSL sliders
-* * Transformations : mirror, rotate, resize
+- **Release 0.4 : codename Eddie**
+  - Color picker improvements
+  - Replace color picker with one that supports HSL sliders
+  - Transformations : mirror, rotate, resize
 
-* Release 0.5 : codename Beat
-* * Selection improvements
-* * Easy access to transformations via the selection overlay
+- **Release 0.5 : codename Beat**
+  - Selection improvements
+  - Easy access to transformations via the selection overlay
 
-* Release 0.6 : codename Roll
-* * Performance improvements
-* * Use webworkers to compute current colors
-* * Use webworkers to update and render background frames
-* * Implement real Undo for as many tools as possible
+- **Release 0.6 : codename Roll**
+  - Performance improvements
+  - Use webworkers to compute current colors
+  - Use webworkers to update and render background frames
+  - Implement real Undo for as many tools as possible
 
-* Release 0.7 : codename Tango
-* * Support alpha channel for colors
-* * Support alpha channel on layers
+- **Release 0.7 : codename Tango**
+  - Support alpha channel for colors
+  - Support alpha channel on layers
 
-* Release 0.8 : codename Proto Man
-* * Custom tools API + repository
+- **Release 0.8 : codename Proto Man**
+  - Custom tools API + repository
 
-Release 0.9 : codename Mega Man
-* * Website improvements ?
+- **Release 0.9 : codename Mega Man**
+  - Website improvements ?
