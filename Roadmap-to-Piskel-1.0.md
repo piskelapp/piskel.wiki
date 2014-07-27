@@ -2,6 +2,8 @@
   - Unit tests
   - Integration tests
 
+![http://piskel-imgstore-a.appspot.com/img/4c2917ae-1571-11e4-bcc1-ffaee7c9348b.gif](http://piskel-imgstore-a.appspot.com/img/4c2917ae-1571-11e4-bcc1-ffaee7c9348b.gif)
+
 - **Release 0.3 : codename Rush**
   - Palette improvements
   - Import external palette
