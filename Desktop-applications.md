@@ -1,8 +1,9 @@
 Piskel is primarily developed as a web application. The Windows and MacOS versions have been built using [node-webkit](https://github.com/rogerwang/node-webkit).
 
 * can be used **offline**
-* same features as the web version
-* same performance as the web version
+* **same features** as the web version
+* **same performance** as the web version
+* not connected to piskelapp.com
 
 New versions will be uploaded for each release of Piskel (see [[Roadmap-to-Piskel-1.0]])
 
