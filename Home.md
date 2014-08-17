@@ -10,5 +10,6 @@ Check-out the (very high-level) roadmap : [[Roadmap-to-Piskel-1.0]]
 
 ## Misc
 
+* [[Desktop applications]] : Windows and Mac OS X builds
 * [[Old versions]] : Contains a few screenshots of earlier versions of the editor
 * [[Z-Index ranges]] : list of already used ranges and guidelines
