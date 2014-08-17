@@ -1,4 +1,4 @@
-Piskel is primarily developed as a web application. The Windows and MacOS versions have been built using [node-webkit](https://github.com/rogerwang/node-webkit).
+The Windows and MacOS versions have been built using [node-webkit](https://github.com/rogerwang/node-webkit).
 
 * can be used **offline**
 * **same features** as the web version
