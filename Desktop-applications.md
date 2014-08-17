@@ -1,4 +1,4 @@
-The Windows and MacOS versions have been built using [node-webkit](https://github.com/rogerwang/node-webkit).
+The desktop versions of Piskel have been built using [node-webkit](https://github.com/rogerwang/node-webkit).
 
 * can be used **offline**
 * **same features** as the web version
