@@ -8,9 +8,9 @@ The desktop versions of Piskel have been built using [node-webkit](https://githu
 New versions will be uploaded for each release of Piskel (see [[Roadmap-to-Piskel-1.0]])
 
 ### Piskel 0.1.0
-* Windows : [piskel-0.1.0.zip](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRb20xOVNiYVNKcGM)
+* Windows : [piskel-0.1.0.zip](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRb20xOVNiYVNKcGM) (hosted on Google Drive)
 
-* Mac OS : [piskel-0.1.0.dmg](https://dl.dropboxusercontent.com/u/17803671/piskel/standalone/mac/piskel-0.1.0.dmg)
+* Mac OS : [piskel-0.1.0.dmg](https://dl.dropboxusercontent.com/u/17803671/piskel/standalone/mac/piskel-0.1.0.dmg) (hosted on Dropbox)
 
 
 
