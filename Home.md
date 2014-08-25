@@ -2,7 +2,10 @@ Check-out the (very high-level) roadmap : [[Roadmap-to-Piskel-1.0]]
 
 ## Contributing
 * [[Development Environment]] : Setup your environment and start coding !
-* [[Fiddler Rules]] : Use [Fiddler](http://www.telerik.com/fiddler) to redirect calls Piskel statics to your local workspace
+* [[Test guidelines]] : 
+** [[Unit tests]]
+** [[Drawing tests]]
+* [[Fiddler Rules]] : Use [Fiddler](http://www.telerik.com/fiddler) to redirect calls to Piskel static files to your local workspace
 
 ## Related projects
 
