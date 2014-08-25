@@ -23,18 +23,18 @@ __recording__
 
 Assuming `grunt server:debug` is running and serves Piskel in debug mode on 9901, go to `http://localhost:9901/?debug&test=true`. 
 
-There should be a small UI on the top left corner of the screen with 3 buttons : 
+You should see a small UI on the top left corner of the screen with 3 buttons : 
 * load test
-* start recording 
-* stop recording (disabled at this stage)
+* start record 
+* stop record (disabled at this stage)
 
-Before clicking on 'start recording', __resize__ your piskel to the size you intend to use for your test, as the resize event is not captured at the moment. All the current tests have been recorded for 5x5 piskels. Smaller piskels mean less events to record and therefore smaller test records.
+Before clicking on 'start record', __resize__ your piskel to the size you intend to use for your test, as the resize event is not captured at the moment. All the current tests have been recorded for 5x5 piskels. Smaller piskels mean less events to record and therefore smaller test records.
 
-Click on 'start recording' (note that this button should be disabled now and 'stop recording' should be enabled).
+Click on 'start record' (note that this button should be disabled now and 'stop recording' should be enabled).
 
 Perform your drawing.
 
-Click on 'stop recording'. A file named 'Piskel_record.json' will be automatically downloaded.
+Click on 'stop record'. A file named 'Piskel_record.json' will be automatically downloaded.
 
 __replay__
 
@@ -49,6 +49,8 @@ There are two different test suites for drawing tests:
 - Regular test suite : `/test/integration/casperjs/drawing-records/TestSuite.json`
 
 Some drawing tests can not run on CasperJS (even though they run fine on all other browsers), that's why the test suites are separated. That being said, this is pretty messy and should be cleaned up later.
+
+Add your new test in the appropriate test suites.
 
 #### Test suite
 
