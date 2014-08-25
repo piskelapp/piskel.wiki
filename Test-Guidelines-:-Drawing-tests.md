@@ -21,7 +21,9 @@ At the moment the Recorder and the Player handle the following events :
 
 __recording__
 
-Assuming `grunt server:debug` is running and serves Piskel in debug mode on 9901, go to `http://localhost:9901/?debug&test=true`. 
+(assuming `grunt server:debug` is running and serves Piskel in debug mode on 9901)
+
+Go to http://localhost:9901/?debug&test=true . 
 
 You should see a small UI on the top left corner of the screen with 3 buttons : 
 * load test
