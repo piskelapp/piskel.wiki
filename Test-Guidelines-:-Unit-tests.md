@@ -2,9 +2,9 @@
 
 __overview__
 
-Unit tests are written using the Jasmine testing framework : http://jasmine.github.io/. 
-
-They are executed using Karma runner : http://karma-runner.github.io/. 
+We use : 
+* Jasmine testing framework : http://jasmine.github.io/. 
+* Karma runner : http://karma-runner.github.io/. 
 
 Please follow the installation guide at http://karma-runner.github.io/0.12/intro/installation.html to install karma-cli as a global.
 
