@@ -12,10 +12,10 @@ All classes related to the drawing tests are in `src/js/devtools`. These files a
 __recorded events__
 
 At the moment the Recorder and the Player handle the following events : 
-* __mouse events__ : captured through the DrawingController MOUSE_EVENT events, with all possible meta modifiers
-* __tool selection__ :  captured through the ToolController TOOL_SELECTED events
-* __color selection__ : captured through the PaletteController [PRIMARY/SECONDARY]_COLOR_SELECTED events
-* __layer/frame modification__ : captured by decorating all methods of pskl.app.PiskelController that raise PISKEL_RESET events
+* __mouse events__ : captured through the DrawingController `MOUSE_EVENT` events, with all possible meta modifiers
+* __tool selection__ :  captured through the ToolController `TOOL_SELECTED` events
+* __color selection__ : captured through the PaletteController `[PRIMARY/SECONDARY]_COLOR_SELECTED` events
+* __layer/frame modification__ : captured by decorating all methods of pskl.app.PiskelController that raise `PISKEL_RESET` events
 
 #### Record new tests
 
