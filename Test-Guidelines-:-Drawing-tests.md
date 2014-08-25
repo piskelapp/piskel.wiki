@@ -23,7 +23,7 @@ __recording__
 
 (assuming `grunt server:debug` is running and serves Piskel in debug mode on 9901)
 
-Go to http://localhost:9901/?debug&test=true . 
+Go to [http://localhost:9901/?debug&test=true](http://localhost:9901/?debug&test=true) 
 
 You should see a small UI on the top left corner of the screen with 3 buttons : 
 * load test
@@ -40,7 +40,11 @@ Click on 'stop record'. A file named 'Piskel_record.json' will be automatically 
 
 __replay__
 
-Going to `http://localhost:9901/?debug&test=true` again (see above), click on 'Load Test' and select a test file. The drawing should be applied step by step.
+Go to [http://localhost:9901/?debug&test=true](http://localhost:9901/?debug&test=true) again (see above).
+
+Click on 'Load Test' and select a test file. 
+
+The drawing should be applied step by step.
 
 __add to test suite__
 
