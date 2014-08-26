@@ -40,7 +40,7 @@ Click on 'stop record'. A file named 'Piskel_record.json' will be automatically 
 
 __replay__
 
-Go to [http://localhost:9901/?debug&test=true](http://localhost:9901/?debug&test=true) again (see above).
+Go to [http://localhost:9901/?debug&test=true](http://localhost:9901/?debug&test=true).
 
 Click on 'Load Test' and select a test file. 
 
@@ -68,7 +68,7 @@ Add your new test in the appropriate test suites.
 
 __run test suite : in browser__
 
-Go to `http://localhost:9901/?debug&test-suite=DrawingTests.browser.js`. 
+Go to [http://localhost:9901/?debug&test-suite=DrawingTests](http://localhost:9901/?debug&test-suite=DrawingTests).browser.js`. 
 
 After loading piskel the test suite will run automatically, with a small UI on the top left of the screen tp follow the status of the tests. Current suite runs in approximately 30 seconds on my machine.
 
