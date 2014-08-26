@@ -46,15 +46,21 @@ Click on 'Load Test' and select a test file.
 
 The drawing should be applied step by step.
 
+FIXME : There is no test status displayed after the replay, just an ugly `window.alert('Test finished : ', success);`
+
 __add to test suite__
 
-The existing drawing tests are located in `/test/integration/casperjs/drawing-records`. Save your test in this folder first.
+The existing drawing tests are located in `/test/drawing/tests`. 
+
+Save your test in this folder first.
 
 There are two different test suites for drawing tests: 
-- CasperJS test suite : array in the beginning of `/test/integration/casperjs/DrawingTest.js`
-- Regular test suite : `/test/integration/casperjs/drawing-records/TestSuite.json`
+- CasperJS test suite : `/test/drawing/DrawingTests.casper.js`
+- Regular/Browser test suite : `/test/drawing/DrawingTests.browser.js`
 
-Some drawing tests can not run on CasperJS (even though they run fine on all other browsers), that's why the test suites are separated. That being said, this is pretty messy and should be cleaned up later.
+Some drawing tests can not run on CasperJS (even though they run fine on all other browsers), that's why the test suites are separated. 
+
+_FIXME : The Casper tests list is in Require module format, while the Browser test suite is a simple JSON object._
 
 Add your new test in the appropriate test suites.
 
@@ -62,7 +68,7 @@ Add your new test in the appropriate test suites.
 
 __run test suite : in browser__
 
-Go to `http://localhost:9901/?debug&test-suite=TestSuite.json`. 
+Go to `http://localhost:9901/?debug&test-suite=DrawingTests.browser.js`. 
 
 After loading piskel the test suite will run automatically, with a small UI on the top left of the screen tp follow the status of the tests. Current suite runs in approximately 30 seconds on my machine.
 
