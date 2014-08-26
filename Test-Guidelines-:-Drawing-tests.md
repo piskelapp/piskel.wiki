@@ -68,7 +68,7 @@ Add your new test in the appropriate test suites.
 
 __run test suite : in browser__
 
-Go to [http://localhost:9901/?debug&test-suite=DrawingTests](http://localhost:9901/?debug&test-suite=DrawingTests).browser.js`. 
+Go to [http://localhost:9901/?debug&test-suite=DrawingTests.browser.js](http://localhost:9901/?debug&test-suite=DrawingTests.browser.js). 
 
 After loading piskel the test suite will run automatically, with a small UI on the top left of the screen tp follow the status of the tests. Current suite runs in approximately 30 seconds on my machine.
 
