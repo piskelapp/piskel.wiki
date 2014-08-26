@@ -6,7 +6,7 @@ The desktop versions of Piskel have been built using [node-webkit](https://githu
 * not connected to piskelapp.com
 
 New versions will be uploaded for each release of Piskel (see [[Roadmap-to-Piskel-1.0]])
-### Piskel 0.2.0
+### Piskel 0.2.0 - Dr Light
 
 * Windows : [piskel-0.2.0.zip](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRZWcwQkRfMUtkWGs) (hosted on Google Drive)
 
