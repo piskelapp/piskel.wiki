@@ -1,6 +1,6 @@
-## Drawing tests
+# Drawing tests
 
-#### Introduction
+### Introduction
 
 __overview__
 
@@ -17,7 +17,7 @@ At the moment the Recorder and the Player handle the following events :
 * __color selection__ : captured through the PaletteController `*_COLOR_SELECTED` events
 * __layer/frame modification__ : captured by decorating all methods of pskl.app.PiskelController that raise `PISKEL_RESET` events
 
-#### Record new tests
+### Record new tests
 
 _Assuming `grunt server:debug` is running and serves Piskel in debug mode on 9901. All urls used in this guide therefore start with [http://localhost:9901](http://localhost:9901) ._
 
@@ -48,7 +48,7 @@ The drawing should be applied step by step.
 
 _FIXME : There is no test status displayed after the replay, just an ugly `window.alert('Test finished : ', success);`_
 
-#### Test suite
+### Test suite
 
 __add to test suite__
 
