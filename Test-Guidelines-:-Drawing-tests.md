@@ -48,6 +48,8 @@ The drawing should be applied step by step.
 
 _FIXME : There is no test status displayed after the replay, just an ugly `window.alert('Test finished : ', success);`_
 
+#### Test suite
+
 __add to test suite__
 
 The existing drawing tests are located in `/test/drawing/tests`. 
@@ -63,8 +65,6 @@ Some drawing tests can not run on CasperJS (even though they run fine on all oth
 _FIXME : The Casper tests list is in Require module format, while the Browser test suite is a simple JSON object._
 
 Add your new test in the appropriate test suites.
-
-#### Test suite
 
 __run test suite : in browser__
 
