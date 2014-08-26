@@ -46,7 +46,7 @@ Click on 'Load Test' and select a test file.
 
 The drawing should be applied step by step.
 
-FIXME : There is no test status displayed after the replay, just an ugly `window.alert('Test finished : ', success);`
+_FIXME : There is no test status displayed after the replay, just an ugly `window.alert('Test finished : ', success);`_
 
 __add to test suite__
 
