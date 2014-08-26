@@ -19,9 +19,9 @@ At the moment the Recorder and the Player handle the following events :
 
 #### Record new tests
 
-__recording__
+_Assuming `grunt server:debug` is running and serves Piskel in debug mode on 9901. All urls used in this guide therefore start with [http://localhost:9901](http://localhost:9901) ._
 
-(assuming `grunt server:debug` is running and serves Piskel in debug mode on 9901)
+__recording__
 
 Go to [http://localhost:9901/?debug&test=true](http://localhost:9901/?debug&test=true) 
 
