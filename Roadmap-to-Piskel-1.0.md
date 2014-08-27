@@ -9,6 +9,8 @@
   - Import external palette
   - Save palette on your account
 
+![http://piskel-imgstore-a.appspot.com/img/be950c28-2e36-11e4-8eac-b170f29b2bfb.gif](http://piskel-imgstore-a.appspot.com/img/be950c28-2e36-11e4-8eac-b170f29b2bfb.gif)
+
 - **Release 0.4 : codename Eddie**
   - Color picker improvements
   - Replace color picker with one that supports HSL sliders
