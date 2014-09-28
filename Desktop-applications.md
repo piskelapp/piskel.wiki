@@ -8,9 +8,11 @@ The desktop versions of Piskel have been built using [node-webkit](https://githu
 New versions will be uploaded for each release of Piskel (see [[Roadmap-to-Piskel-1.0]])
 ### Piskel 0.3.0 - Rush
 
-* Windows : [piskel-0.3.0.zip](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRc2xWZTVoR0NVb2c) (hosted on Google Drive)
+* Windows : [piskel-0.3.0.zip](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRc2xWZTVoR0NVb2c) (Google Drive)
 
-* Mac OS : [piskel-0.3.0.dmg](https://dl.dropboxusercontent.com/u/17803671/piskel/standalone/mac/piskel-0.3.0.dmg) (hosted on Dropbox)
+* Mac OS : [piskel-0.3.0.dmg](https://dl.dropboxusercontent.com/u/17803671/piskel/standalone/mac/piskel-0.3.0.dmg) (Dropbox)
+
+* Linux : [piskel-0.3.0-32bits.zip](https://dl.dropboxusercontent.com/u/17803671/piskel/standalone/linux/piskel-0.3.0-32bits.zip) [piskel-0.3.0-64bits.zip](https://dl.dropboxusercontent.com/u/17803671/piskel/standalone/linux/piskel-0.3.0-64bits.zip) (Dropbox)
 
 ### Piskel 0.2.0 - Dr Light
 
