@@ -2,6 +2,7 @@ Check-out the (very high-level) roadmap : [[Roadmap-to-Piskel-1.0]]
 
 ## Contributing
 * [[Development Environment]] : Setup your environment and start coding !
+* [[Code Conventions]] : Code styleguide
 * [[Test guidelines]] : 
   * [[Test Guidelines : Unit tests]] 
   * [[Test Guidelines : Drawing tests]]
