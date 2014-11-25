@@ -12,7 +12,7 @@ New versions will be uploaded for each release of Piskel (see [[Roadmap-to-Piske
 
 * Mac OS : [piskel-0.4.0.dmg](https://dl.dropboxusercontent.com/u/17803671/piskel/standalone/mac/piskel-0.4.0.dmg) (Dropbox)
 
-* Linux : [piskel-0.3.0-32bits.zip](https://dl.dropboxusercontent.com/u/17803671/piskel/standalone/linux/piskel-0.4.0-32bits.zip) or [piskel-0.3.0-64bits.zip](https://dl.dropboxusercontent.com/u/17803671/piskel/standalone/linux/piskel-0.4.0-64bits.zip) (Dropbox)
+* Linux : [piskel-0.4.0-32bits.zip](https://dl.dropboxusercontent.com/u/17803671/piskel/standalone/linux/piskel-0.4.0-32bits.zip) or [piskel-0.4.0-64bits.zip](https://dl.dropboxusercontent.com/u/17803671/piskel/standalone/linux/piskel-0.4.0-64bits.zip) (Dropbox)
 ### Piskel 0.3.0 - Rush
 
 * Windows : [piskel-0.3.0.zip](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRc2xWZTVoR0NVb2c) (Google Drive)
