@@ -10,9 +10,9 @@ New versions will be uploaded for each release of Piskel (see [[Roadmap-to-Piske
 
 * Windows : [piskel-0.4.1.zip](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRdFVMUHJyanhaY1k) (Google Drive)
 
-* Mac OS : Not available yet.
+* Mac OS : [piskel-0.4.1.dmg](https://dl.dropboxusercontent.com/u/17803671/piskel/standalone/mac/piskel-0.4.1.dmg) (Dropbox)
 
-* Linux : Not available yet.
+* Linux : [piskel-0.4.1-32bits.zip](https://dl.dropboxusercontent.com/u/17803671/piskel/standalone/linux/piskel-0.4.1-32bits.zip) or [piskel-0.4.1-64bits.zip](https://dl.dropboxusercontent.com/u/17803671/piskel/standalone/linux/piskel-0.4.1-64bits.zip) (Dropbox)
 
 ### Piskel 0.3.0 - Rush
 
