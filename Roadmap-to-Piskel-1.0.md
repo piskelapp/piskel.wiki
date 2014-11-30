@@ -23,6 +23,7 @@
   - Selection improvements
   - Easy access to transformations via the selection overlay
 
+![http://piskel-imgstore-a.appspot.com/img/b7104f97-78e2-11e4-a4d0-29476690463d.gif](http://piskel-imgstore-a.appspot.com/img/b7104f97-78e2-11e4-a4d0-29476690463d.gif)
 - **Release 0.6 : codename Roll**
   - Performance improvements
   - Use webworkers to compute current colors
