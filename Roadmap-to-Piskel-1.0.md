@@ -32,7 +32,7 @@
     - Display message to prompt to reload backup 
   - **Documentation**: add disclaimer about Linux builds (cf http://snemanden.com/blog/running-piskel)
 
-![http://piskel-imgstore-a.appspot.com/img/b7104f97-78e2-11e4-a4d0-29476690463d.gif](http://piskel-imgstore-a.appspot.com/img/b7104f97-78e2-11e4-a4d0-29476690463d.gif)
+![http://piskel-imgstore-a.appspot.com/img/22fc51eb-78e4-11e4-8e26-29476690463d.gif](http://piskel-imgstore-a.appspot.com/img/22fc51eb-78e4-11e4-8e26-29476690463d.gif)
 - **Release 0.6 : codename Roll**
   - Performance improvements
   - Use webworkers to compute current colors
