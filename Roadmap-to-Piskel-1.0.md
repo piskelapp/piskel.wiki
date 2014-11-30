@@ -20,8 +20,14 @@
 
 
 - **Release 0.5 : codename Beat**
-  - Selection improvements
-  - Easy access to transformations via the selection overlay
+  - UX : rework save/export panel
+  - UX : Selection improvements
+  - Start CSS cleanup (prevision for themes)
+  - Perf : move periodic backup to webworker
+  - Perf : use diff to draw less
+  - Feature : save using a shortcut
+  - Feature : display message to prompt to reload backup 
+  - Documentation : add disclaimer about Linux builds (cf http://snemanden.com/blog/running-piskel)
 
 ![http://piskel-imgstore-a.appspot.com/img/b7104f97-78e2-11e4-a4d0-29476690463d.gif](http://piskel-imgstore-a.appspot.com/img/b7104f97-78e2-11e4-a4d0-29476690463d.gif)
 - **Release 0.6 : codename Roll**
