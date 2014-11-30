@@ -16,6 +16,9 @@
   - Replace color picker with one that supports HSL sliders
   - Transformations : mirror, rotate, resize
 
+![http://piskel-imgstore-a.appspot.com/img/add1d72e-78e1-11e4-8bf1-29476690463d.gif](http://piskel-imgstore-a.appspot.com/img/add1d72e-78e1-11e4-8bf1-29476690463d.gif)
+
+
 - **Release 0.5 : codename Beat**
   - Selection improvements
   - Easy access to transformations via the selection overlay
