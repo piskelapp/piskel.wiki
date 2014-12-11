@@ -6,7 +6,7 @@ The desktop versions of Piskel have been built using [node-webkit](https://githu
 * not connected to piskelapp.com
 
 New versions will be uploaded for each release of Piskel (see [[Roadmap-to-Piskel-1.0]])
-### Piskel 0.4.0 - Rush
+### Piskel 0.4.0 - Eddie
 
 * Windows : [piskel-0.4.1.zip](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRdFVMUHJyanhaY1k) (Google Drive)
 
