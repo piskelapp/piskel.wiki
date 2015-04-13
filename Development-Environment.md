@@ -1,16 +1,15 @@
 ## Prerequisite
 To build Piskel, you need to :
-- install Node and Grunt.
-- clone the repository
-- run npm install
+- install [https://nodejs.org/ node] and grunt-cli `npm install grunt-cli -g`.
+- clone the repository https://github.com/juliandescottes/piskel.git
+- run `npm install`
+- install CasperJS (needed for integration tests)
 
-You will need to install casperJs in order to run the integration tests
-
-## Build
+## Grunt build targets
 
 ### default
 
-Use `grunt` to build the application. The outcome of the build will be put into the `/dest` folder. 
+`grunt` will build piskel into the `/dest` folder at the root of your repository. 
 
 ### serve
 
