@@ -12,19 +12,21 @@ You will need to install casperJs in order to run the integration tests
 
 Use `grunt` to build the application. The outcome of the build will be put into the `/dest` folder. 
 
-### server
+### serve
 
-Use `grunt server` to build the application, start a server and open your default browser on the homepage. Easiest way to launch the application locally to quickly try out a local install.
+`grunt serve` will : 
+- build the application
+- start a server on port __9001__ (serving `dest` folder)
+- open a browser on `http://localhost:9001/?debug`
+- watch for changes, and rebuild the application if needed
 
-### server:watch
+### serve-debug
 
-`grunt server:watch` does the same as `grunt server` and also rebuilds the application on the fly when the source is modified.
+`grunt serve-debug` will : 
+- start a server on port __9901__ (serving `/src` folder)
+- open a browser on `http://localhost:9901/?debug`
 
-### server:debug
-
-`grunt server:debug` starts a webserver on the `/src` folder, and opens the application in debug mode (appending _?debug_ to the url). 
-
-The application will use unpackaged and unminified files read directly from the source folder. 
+With `?debug`, piskel will use unpackaged and unminified files. 
 
 ### test
 
