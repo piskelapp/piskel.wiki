@@ -30,7 +30,11 @@ With `?debug`, piskel will use unpackaged and unminified files.
 
 ### test
 
-Use `grunt test` to run jshint validation, closure compilation and integration tests. You will need casperJs to run the integration tests.
+`grunt test` will : 
+- leading indent validation
+- perform jshint validation
+- execute unit tests
+- execute integration tests (casperJS installation required)
 
 ## Continuous integration
 
