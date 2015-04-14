@@ -1,5 +1,4 @@
-### Code style
-Consistency matters. Piskel is using the following conventions : 
+Consistency matters. For example, Piskel is using the following conventions : 
 - **indentation** : indent with spaces, 2 spaces per indent
 - **case** : variable names are in camelcase, constant names are in uppercase
 - **private** : 'private' methods are suffixed with one underscore : `myPublicMethod` and `myPrivateMethod_` 
