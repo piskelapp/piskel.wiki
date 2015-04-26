@@ -20,6 +20,17 @@
 
 
 - **Release 0.5 : codename Beat**
+
+![http://piskel-imgstore-a.appspot.com/img/22fc51eb-78e4-11e4-8e26-29476690463d.gif](http://piskel-imgstore-a.appspot.com/img/22fc51eb-78e4-11e4-8e26-29476690463d.gif)
+- **Release 0.6 : codename Roll**
+
+- **Release 0.7 : codename Tango**
+
+- **Release 0.8 : codename Proto Man**
+
+- **Release 0.9 : codename Mega Man**
+
+- **Features/Ideas**
   - **UX**: 
     - Rework save/export panel
     - Selection improvements
@@ -31,20 +42,10 @@
     - Save using a shortcut
     - Display message to prompt to reload backup 
   - **Documentation**: add disclaimer about Linux builds (cf http://snemanden.com/blog/running-piskel)
-
-![http://piskel-imgstore-a.appspot.com/img/22fc51eb-78e4-11e4-8e26-29476690463d.gif](http://piskel-imgstore-a.appspot.com/img/22fc51eb-78e4-11e4-8e26-29476690463d.gif)
-- **Release 0.6 : codename Roll**
   - Performance improvements
-  - Use webworkers to compute current colors
   - Use webworkers to update and render background frames
   - Implement real Undo for as many tools as possible
-
-- **Release 0.7 : codename Tango**
   - Support alpha channel for colors
   - Support alpha channel on layers
-
-- **Release 0.8 : codename Proto Man**
   - Custom tools API + repository
-
-- **Release 0.9 : codename Mega Man**
-  - Website improvements ?
+  - Website improvements
