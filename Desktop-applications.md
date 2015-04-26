@@ -9,7 +9,7 @@ New versions will be uploaded for each release of Piskel (see [[Roadmap-to-Piske
 
 ### Piskel 0.5.0 - Beat
 
-* Windows : [Piskel-0.5.0-x86.zip](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRdy1VUW1mUHRWcWs) (Google Drive)
+* Windows : [piskel-0.5.0-x86.zip](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRdy1VUW1mUHRWcWs) (Google Drive)
 
 * Mac OS : [piskel-0.5.0.dmg](https://dl.dropboxusercontent.com/u/17803671/piskel/standalone/mac/piskel-0.5.0.dmg) (Dropbox)
 
