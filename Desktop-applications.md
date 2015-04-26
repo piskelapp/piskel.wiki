@@ -7,6 +7,13 @@ The desktop versions of Piskel have been built using [node-webkit](https://githu
 
 New versions will be uploaded for each release of Piskel (see [[Roadmap-to-Piskel-1.0]])
 
+### Piskel 0.5.0 - Beat
+
+* Windows 64bits : [Piskel-0.5.0-x64.zip](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRZHlRLXVSWW1CY1E) (Google Drive)
+
+* Windows 32bits : [Piskel-0.5.0-x86.zip](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRdy1VUW1mUHRWcWs) (Google Drive)
+
+
 ### Piskel 0.4.2 - Eddiev2
 
 * Windows : [piskel-0.4.2.zip](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRNXRzZXlrc2F1SjQ) (Google Drive)
