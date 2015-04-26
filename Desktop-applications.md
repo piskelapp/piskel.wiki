@@ -9,9 +9,9 @@ New versions will be uploaded for each release of Piskel (see [[Roadmap-to-Piske
 
 ### Piskel 0.5.0 - Beat
 
-* Windows 64bits : [Piskel-0.5.0-x64.zip](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRZHlRLXVSWW1CY1E) (Google Drive)
+* Windows : [Piskel-0.5.0-x86.zip](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRdy1VUW1mUHRWcWs) (Google Drive)
 
-* Windows 32bits : [Piskel-0.5.0-x86.zip](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRdy1VUW1mUHRWcWs) (Google Drive)
+* Linux : [piskel-0.5.0-32bits.zip](https://dl.dropboxusercontent.com/u/17803671/piskel/standalone/linux/piskel-0.5.0-32bits.zip) or [piskel-0.5.0-64bits.zip](https://dl.dropboxusercontent.com/u/17803671/piskel/standalone/linux/piskel-0.5.0-64bits.zip) (Dropbox)
 
 
 ### Piskel 0.4.2 - Eddiev2
