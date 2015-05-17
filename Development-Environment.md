@@ -19,9 +19,9 @@ To build Piskel, you need to :
 - open a browser on `http://localhost:9001/?debug`
 - watch for changes, and rebuild the application if needed
 
-### serve-debug
+### play
 
-`grunt serve-debug` will : 
+`grunt play` will : 
 - start a server on port __9901__ (serving `/src` folder)
 - open a browser on `http://localhost:9901/?debug`
 
