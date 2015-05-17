@@ -1,6 +1,6 @@
 ## Prerequisite
 To build Piskel, you need to :
-- install [https://nodejs.org/ node] and grunt-cli `npm install grunt-cli -g`.
+- install (https://nodejs.org/ node) and grunt-cli `npm install grunt-cli -g`.
 - clone the repository https://github.com/juliandescottes/piskel.git
 - run `npm install`
 - install CasperJS (needed for integration tests)
