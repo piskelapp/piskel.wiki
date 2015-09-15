@@ -1,15 +1,18 @@
 # Drawing tests
 
-### Introduction
+### TLDR
 
-__overview__
+- record & replay tests : [http://localhost:9901/?debug&test=true](http://localhost:9901/?debug&test=true) 
+- run the test suite : [http://localhost:9901/?debug&test-suite=DrawingTests.browser.js](http://localhost:9901/?debug&test-suite=DrawingTests.browser.js)
+
+### What is a drawing test ?
 
 Drawing tests are records of events that can be replayed automatically to recreate a piskel.
 The record contains the list of events as well as the expected outcome of the drawing, in the form of a spritesheet png captured at the end of the recording. 
 
 All classes related to the drawing tests are in `src/js/devtools`. These files are not included in the built version of Piskel. This means you need to use the debug mode to either record or play drawing tests.
 
-__recorded events__
+### What do they record ?
 
 At the moment the Recorder and the Player handle the following events : 
 * __mouse events__ : captured via DrawingController `MOUSE_EVENT`, with meta modifiers
@@ -18,11 +21,9 @@ At the moment the Recorder and the Player handle the following events :
 * __color selection__ : captured via PaletteController `*_COLOR_SELECTED`
 * __layer/frame modification__ : captured by decorating all methods of pskl.app.PiskelController that raise `PISKEL_RESET` events
 
-### Record new tests
+### How to record a new test ?
 
-_Assuming `grunt server:debug` is running and serves Piskel in debug mode on 9901. All urls used in this guide therefore start with [http://localhost:9901](http://localhost:9901) ._
-
-__recording__
+_Assuming `grunt play` is running and serves Piskel in debug mode on 9901. All urls used in this guide therefore start with [http://localhost:9901](http://localhost:9901) ._
 
 Go to [http://localhost:9901/?debug&test=true](http://localhost:9901/?debug&test=true) 
 
@@ -39,7 +40,7 @@ Perform your drawing.
 
 Click on 'stop record'. A file named 'Piskel_record.json' will be automatically downloaded.
 
-__replay__
+### How to replay a test ?
 
 Go to [http://localhost:9901/?debug&test=true](http://localhost:9901/?debug&test=true).
 
@@ -49,9 +50,7 @@ The drawing should be applied step by step.
 
 _FIXME : There is no test status displayed after the replay, just an ugly `window.alert('Test finished : ', success);`_
 
-### Test suite
-
-__add to test suite__
+### How to add a test in a Test Suite ?
 
 The existing drawing tests are located in `/test/drawing/tests`. 
 
@@ -66,6 +65,8 @@ Some drawing tests can not run on CasperJS (even though they run fine on all oth
 _FIXME : The Casper tests list is in Require module format, while the Browser test suite is a simple JSON object._
 
 Add your new test in the appropriate test suites.
+
+### How to run a Test Suite ?
 
 __run test suite : in browser__
 
