@@ -5,13 +5,15 @@ The desktop versions of Piskel have been built using [node-webkit](https://githu
 * **same performance** as the web version
 * not connected to piskelapp.com
 
-### Piskel 0.6.0
+## Piskel 0.6.0 (latest)
 
-* Windows : Not available yet
+* Windows : [piskel-0.6.0.zip](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRV000MF84d2ZhdkE) (Google Drive)
 
 * Mac OS : [piskel-0.6.0.dmg](https://dl.dropboxusercontent.com/u/17803671/piskel/standalone/mac/piskel-0.6.0.dmg) (Dropbox)
 
-* Linux : Not available yet
+* Linux : [piskel-0.6.0-64bits.zip](https://dl.dropboxusercontent.com/u/17803671/piskel/standalone/linux/piskel-0.6.0-64bits.zip) (Dropbox)
+
+## Older versions
 
 ### Piskel 0.5.5.1 (and 0.5.5.2 for Linux !) - Beat
 
