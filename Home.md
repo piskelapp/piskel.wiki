@@ -16,4 +16,4 @@
 * [[Desktop applications]] : Windows and Mac OS X builds
 * [[Old versions]] : Contains a few screenshots of earlier versions of the editor
 * [[Z-Index ranges]] : list of already used ranges and guidelines
-* [[Building linux desktop application]] : reminders when building the desktop app for linux
+* [[Building desktop applications]] : reminders when building the desktop app for linux
