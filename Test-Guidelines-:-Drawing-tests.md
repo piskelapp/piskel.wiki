@@ -80,8 +80,12 @@ Use `grunt test-local`.
 
 DrawingTest.js will be executed and will run drawing tests for all the drawing tests defined in the CasperJS test suite.
 
-__run test suite : with travis__
+### Performance tests
 
-Drawing tests always fail on Travis at the moment. 
-
-Until this is fixed, CasperJS DrawingTest is skipped on Travis.
+- checkout commit 1
+- go to http://localhost:9901/?debug&test-suite=DrawingTests.perf.js
+- write down results (repeat a few times to avoid statiscal errors)
+- checkout commit 2
+- go to http://localhost:9901/?debug&test-suite=DrawingTests.perf.js
+- write down results (repeat a few times to avoid statiscal errors)
+- compare results for commit 1 and commit 2
