@@ -5,6 +5,7 @@
 * [[Test guidelines]] : 
   * [[Test Guidelines : Unit tests]] 
   * [[Test Guidelines : Drawing tests]]
+  * [[Test Guidelines : Integration tests]]
 * [[Fiddler Rules]] : Use [Fiddler](http://www.telerik.com/fiddler) to redirect calls to Piskel static files to your local workspace
 
 ## Related projects
