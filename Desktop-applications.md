@@ -9,7 +9,7 @@ The desktop versions of Piskel have been built using [node-webkit](https://githu
 ## Piskel 0.10.0 BETA (might be unstable/buggy)
 
 This is a beta version! Help us by testing them and reporting bugs & issues you might find.
-* Windows : [piskel-0.10.0-beta.zip](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRaHpQSUQtTDktb00)
+* Windows : [piskel-0.10.0-beta-2.zip](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRN3k1aElKV2hNbjQ)
 
 * Mac OS : [piskel-0.10.0-beta.dmg](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRVE1NUGhsR1hhaEk) 
 
