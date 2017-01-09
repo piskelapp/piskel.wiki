@@ -9,7 +9,7 @@
 
 ## Misc
 
-* [[Desktop applications]] : Windows and Mac OS X builds
+* [[Desktop applications]] : Windows / Mac OS X / Linux builds
 * [[Building desktop applications]] : instructions to build offline apps yourself
 * [[Old versions]] : Contains a few screenshots of earlier versions of the editor
 * [[Z-Index ranges]] : list of already used ranges and guidelines
