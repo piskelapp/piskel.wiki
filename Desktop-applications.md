@@ -13,6 +13,8 @@ This is a beta version! Help us by testing them and reporting bugs & issues you 
 
 * Mac OS : [piskel-0.10.0-beta.dmg](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRVE1NUGhsR1hhaEk) 
 
+* Linux : [piskel-0.10.0-beta-2-64bits.zip](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRWHg5dk01TEduNlU)
+
 ## Piskel 0.8.0 (latest)
 
 * Windows : [piskel-0.8.0.zip](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRLVVrSHFhSUdPZnc) (Google Drive)
