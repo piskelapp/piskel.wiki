@@ -2,6 +2,8 @@
 ## Contributing
 * [[Development Environment]] : Setup your environment and start coding !
 * [[Code Style]]
+* [[How to]]
+  * [[ How to create a new dialog ]]
 * [[Test guidelines]] : 
   * [[Test Guidelines : Unit tests]] 
   * [[Test Guidelines : Drawing tests]]
