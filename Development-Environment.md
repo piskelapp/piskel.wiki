@@ -33,7 +33,7 @@ With `?debug`, piskel will use unpackaged and unminified files.
 - leading indent validation
 - perform jshint validation
 - execute unit tests
-- execute integration tests (casperJS installation required)
+- execute integration tests
 
 ## Continuous integration
 
