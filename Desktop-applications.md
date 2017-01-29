@@ -6,14 +6,13 @@ The desktop versions of Piskel have been built using [node-webkit](https://githu
 * not connected to piskelapp.com
 
 
-## Piskel 0.10.0 BETA (might be unstable/buggy)
+## Piskel 0.10.0
 
-This is a beta version! Help us by testing them and reporting bugs & issues you might find.
-* Windows : [piskel-0.10.0-beta-2.zip](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRN3k1aElKV2hNbjQ)
+* Windows : [piskel-0.10.0.zip](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRZmR4amdjajI0Q3c)
 
-* Mac OS : [piskel-0.10.0-beta.dmg](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRVE1NUGhsR1hhaEk) 
+* Mac OS : [piskel-0.10.0.dmg](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRM1pqODV2bXg4ZmM) 
 
-* Linux : [piskel-0.10.0-beta-2-64bits.zip](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRemFUSnhRcThuMDQ)
+* Linux : [piskel-0.10.0-64bits.zip](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRemFUSnhRcThuMDQ)
 
 ## Piskel 0.8.0 (latest)
 
