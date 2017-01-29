@@ -6,7 +6,7 @@ The desktop versions of Piskel have been built using [node-webkit](https://githu
 * not connected to piskelapp.com
 
 
-## Piskel 0.10.0
+## Piskel 0.10.0 (latest)
 
 * Windows : [piskel-0.10.0.zip](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRZmR4amdjajI0Q3c)
 
@@ -14,7 +14,7 @@ The desktop versions of Piskel have been built using [node-webkit](https://githu
 
 * Linux : [piskel-0.10.0-64bits.zip](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRemFUSnhRcThuMDQ)
 
-## Piskel 0.8.0 (latest)
+## Piskel 0.8.0
 
 * Windows : [piskel-0.8.0.zip](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRLVVrSHFhSUdPZnc) (Google Drive)
 
