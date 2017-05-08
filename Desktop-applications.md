@@ -14,6 +14,17 @@ The desktop versions of Piskel have been built using [node-webkit](https://githu
 
 * Linux : [piskel-0.10.0-64bits.zip](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRSThZOURTRWNOd1k)
 
+
+***
+
+`!!!!   MOST OF THE LINKS BELOW ARE OUTDATED BECAUSE OF A POLICY CHANGE FROM DROPBOX   !!!!`
+
+`!!!! Please contact me via a github issue or email/twitter if you need an old version !!!!`
+
+***
+
+
+
 ## Piskel 0.8.0
 
 * Windows : [piskel-0.8.0.zip](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRLVVrSHFhSUdPZnc) (Google Drive)
