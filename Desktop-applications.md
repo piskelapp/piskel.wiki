@@ -17,9 +17,9 @@ The desktop versions of Piskel have been built using [node-webkit](https://githu
 
 ***
 
-`!!!!   MOST OF THE LINKS BELOW ARE OUTDATED BECAUSE OF A POLICY CHANGE FROM DROPBOX   !!!!`
+**Most of the links below are outdated because of a policy change from Dropbox.**
 
-`!!!! Please contact me via a github issue or email/twitter if you need an old version !!!!`
+Please contact me via a GitHub issue or email/twitter if you need an old version, I will reupload it somewhere else. 
 
 ***
 
