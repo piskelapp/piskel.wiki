@@ -5,8 +5,14 @@ The desktop versions of Piskel have been built using [node-webkit](https://githu
 * **same performance** as the web version
 * not connected to piskelapp.com
 
+## Piskel 0.11.0 (latest)
+* Windows : [piskel-0.11.0.zip](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRODlNZFd5TzZ3NHc)
 
-## Piskel 0.10.0 (latest)
+* Mac OS : not ready yet
+
+* Linux : [piskel-0.11.0-64bits.zip](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRcGh4U2ZrdG1aeFE)
+
+## Piskel 0.10.0
 
 * Windows : [piskel-0.10.0.zip](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRZmR4amdjajI0Q3c)
 
@@ -23,17 +29,9 @@ Please contact me via a GitHub issue or email/twitter if you need an old version
 
 ***
 
-
-
-## Piskel 0.8.0
-
-* Windows : [piskel-0.8.0.zip](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRLVVrSHFhSUdPZnc) (Google Drive)
-
-* Mac OS : [piskel-0.8.0.dmg](https://dl.dropboxusercontent.com/u/17803671/piskel/standalone/mac/Piskel-0.8.0.dmg) (Dropbox)
-
-* Linux : [piskel-0.8.0-64bits.zip](https://dl.dropboxusercontent.com/u/17803671/piskel/standalone/linux/piskel-0.8.0-64bits.zip) (Dropbox)
-
 ## Older versions
+
+* Piskel 0.8.0 - Windows : [piskel-0.8.0.zip](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRLVVrSHFhSUdPZnc), Mac OS : [piskel-0.8.0.dmg](https://dl.dropboxusercontent.com/u/17803671/piskel/standalone/mac/piskel-0.8.0.dmg), Linux : [piskel-0.8.0-64bits.zip](https://dl.dropboxusercontent.com/u/17803671/piskel/standalone/linux/piskel-0.8.0-64bits.zip)
 
 * Piskel 0.6.0 - Windows : [piskel-0.6.0.zip](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRV000MF84d2ZhdkE), Mac OS : [piskel-0.6.0.dmg](https://dl.dropboxusercontent.com/u/17803671/piskel/standalone/mac/piskel-0.6.0.dmg), Linux : [piskel-0.6.0-64bits.zip](https://dl.dropboxusercontent.com/u/17803671/piskel/standalone/linux/piskel-0.6.0-64bits.zip)
 
