@@ -8,7 +8,7 @@ The desktop versions of Piskel have been built using [node-webkit](https://githu
 ## Piskel 0.11.0 (latest)
 * Windows : [piskel-0.11.0.zip](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRODlNZFd5TzZ3NHc)
 
-* Mac OS : not ready yet
+* Mac OS : [piskel-0.11.0.dmg](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRTHZxSzlyVWFGODg)
 
 * Linux : [piskel-0.11.0-64bits.zip](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRcGh4U2ZrdG1aeFE)
 
