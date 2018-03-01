@@ -63,4 +63,4 @@ Please contact me via a GitHub issue or email/twitter if you need an old version
 
 * Piskel 0.2.0 - Windows : [piskel-0.2.0.zip](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRNUo4bTJjTml1Q28), Mac OS : [piskel-0.2.0.dmg](https://dl.dropboxusercontent.com/u/17803671/piskel/standalone/mac/piskel-0.2.0.dmg)
 
-* Piskel 0.1.0 - Windows : [piskel-0.1.0.zip](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRb20xOVNiYVNKcGM), Mac OS : [piskel-0.1.0.dmg](https://dl.dropboxusercontent.com/u/17803671/piskel/standalone/mac/piskel-0.1.0.dmg)
+* Piskel 0.1.0 - Windows : [piskel-0.1.0.zip](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRb20xOVNiYVNKcGM), Mac OS : [piskel-0.1.0.dmg](https://drive.google.com/uc?export=download&id=0BwPjxqZA0YlRd1p5eWJ3TnZ3S3M)
