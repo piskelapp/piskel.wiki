@@ -11,7 +11,7 @@
 
 ## Misc
 
-* [[About canvas-based browser fingerprinting and Brave browser]]
+* [[About canvas‐based browser fingerprinting and Brave browser]]
 * [[Desktop applications]] : Windows / Mac OS X / Linux builds
 * [[Building desktop applications]] : instructions to build offline apps yourself
 * [[Old versions]] : Contains a few screenshots of earlier versions of the editor
