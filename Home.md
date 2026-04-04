@@ -1,5 +1,8 @@
 
 ## Contributing
+
+Before starting any work, see our [contribution guidelines](https://github.com/piskelapp/piskel?tab=readme-ov-file#about-pr-contributions).
+
 * [[Development Environment]] : Setup your environment and start coding !
 * [[Code Style]]
 * [[How to]]
